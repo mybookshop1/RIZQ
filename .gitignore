@@ -1,0 +1,40 @@
+# Bog'liqliklar / зависимости
+node_modules/
+
+# Qurilma natijasi / сборка
+dist/
+dist-ssr/
+*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Muhit o'zgaruvchilari / переменные окружения
+.env
+.env.*
+!.env.example
+
+# Ichki hujjatlar va taqdimotlar (repozitoriyga tushmaydi)
+# Внутренние документы и презентации — в репозиторий не попадают
+*.md
+!README.md
+*.docx
+*.doc
+*.pdf
+*.pptx
+docs/
+presentation/
+
+# Muharrir va tizim fayllari / редакторы и системные файлы
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Loglar / логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
